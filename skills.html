@@ -1,164 +1,162 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills and Education | Yayneabeba</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>My Skills and Education</h1>
-
-        <nav aria-label="Main Navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="skills.html">Skills and Education</a></li>
-                <li><a href="projects.html">Projects and Achievements</a></li>
-                <li><a href="media.html">Media and Interests</a></li>
-                <li><a href="contact.html">Contact Me</a></li>
+    <header class="site-header">
+        <h1 class="site-title">My Skills and Education</h1>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+                <li><a href="skills.html" class="nav-link active" aria-current="page">Skills and Education</a></li>
+                <li><a href="projects.html" class="nav-link">Projects and Achievements</a></li>
+                <li><a href="media.html" class="nav-link">Media and Interests</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Me</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section>
+    <main class="content">
+
+        <section class="card">
             <h2>My Education</h2>
 
-            <table border="1">
-                <caption>My Educational Background</caption>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <caption>My Educational Background</caption>
 
-                <thead>
-                    <tr>
-                        <th>Institution</th>
-                        <th>Field of Study</th>
-                        <th>Period</th>
-                    </tr>
-                </thead>
+                    <thead>
+                        <tr>
+                            <th>Institution</th>
+                            <th>Field of Study</th>
+                            <th>Period</th>
+                        </tr>
+                    </thead>
 
-                <tbody>
-                    <tr>
-                        <td>Addis Ababa Science and Technology University</td>
-                        <td>Software Engineering</td>
-                        <td>2024–Present</td>
-                    </tr>
-                </tbody>
-            </table>
+                    <tbody>
+                        <tr>
+                            <td>Addis Ababa Science and Technology University</td>
+                            <td>Software Engineering</td>
+                            <td>2024–Present</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section>
+        <section class="card">
             <h2>My Technical Skills</h2>
 
-            <table border="1">
-                <caption>Technical and Creative Skills</caption>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <caption>Technical and Creative Skills</caption>
 
-                <thead>
-                    <tr>
-                        <th>Skill</th>
-                        <th>Category</th>
-                        <th>Level</th>
-                    </tr>
-                </thead>
+                    <thead>
+                        <tr>
+                            <th>Skill</th>
+                            <th>Category</th>
+                            <th>Level</th>
+                        </tr>
+                    </thead>
 
-                <tbody>
-                    <tr>
-                        <td>HTML</td>
-                        <td>Web Development</td>
-                        <td>Practicing</td>
-                    </tr>
-                    <tr>
-                        <td>CSS</td>
-                        <td>Web Design</td>
-                        <td>Practicing</td>
-                    </tr>
-                    <tr>
-                        <td>JavaScript</td>
-                        <td>Programming</td>
-                        <td>Developing</td>
-                    </tr>
-                    <tr>
-                        <td>C++</td>
-                        <td>Programming</td>
-                        <td>Basic</td>
-                    </tr>
-                    <tr>
-                        <td>Script and Poem Writing</td>
-                        <td>Creative Writing</td>
-                        <td>Creative Skill</td>
-                    </tr>
-                    <tr>
-                        <td>Content Creation</td>
-                        <td>Digital Content</td>
-                        <td>Creative Skill</td>
-                    </tr>
-                </tbody>
-            </table>
+                    <tbody>
+                        <tr>
+                            <td>HTML</td>
+                            <td>Web Development</td>
+                            <td>Practicing</td>
+                        </tr>
+                        <tr>
+                            <td>CSS</td>
+                            <td>Web Design</td>
+                            <td>Practicing</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>Programming</td>
+                            <td>Developing</td>
+                        </tr>
+                        <tr>
+                            <td>C++</td>
+                            <td>Programming</td>
+                            <td>Basic</td>
+                        </tr>
+                        <tr>
+                            <td>Script and Poem Writing</td>
+                            <td>Creative Writing</td>
+                            <td>Creative Skill</td>
+                        </tr>
+                        <tr>
+                            <td>Content Creation</td>
+                            <td>Digital Content</td>
+                            <td>Creative Skill</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section>
+        <section class="card">
             <h2>My Learning Progress</h2>
 
-            <label for="html-progress">HTML:</label>
-            <progress id="html-progress" value="80" max="100">
-                80%
-            </progress>
+            <div class="progress-group">
+                <label for="html-progress">HTML:</label>
+                <progress id="html-progress" value="80" max="100">80%</progress>
+            </div>
 
-            <br><br>
+            <div class="progress-group">
+                <label for="css-progress">CSS:</label>
+                <progress id="css-progress" value="70" max="100">70%</progress>
+            </div>
 
-            <label for="css-progress">CSS:</label>
-            <progress id="css-progress" value="70" max="100">
-                70%
-            </progress>
-
-            <br><br>
-
-            <label for="js-progress">JavaScript:</label>
-            <progress id="js-progress" value="60" max="100">
-                60%
-            </progress>
+            <div class="progress-group">
+                <label for="js-progress">JavaScript:</label>
+                <progress id="js-progress" value="60" max="100">60%</progress>
+            </div>
         </section>
 
-        <section>
+        <section class="card">
             <h2>Definitions of Web Technologies</h2>
 
-            <dl>
-                <dt><strong>HTML</strong></dt>
+            <dl class="def-list">
+                <dt>HTML</dt>
                 <dd>A markup language used to structure web pages.</dd>
 
-                <dt><strong>CSS</strong></dt>
+                <dt>CSS</dt>
                 <dd>A style sheet language used to design web pages.</dd>
 
-                <dt><strong>JavaScript</strong></dt>
+                <dt>JavaScript</dt>
                 <dd>A programming language used to make web pages interactive.</dd>
 
-                <dt><strong>Git</strong></dt>
+                <dt>Git</dt>
                 <dd>A version control system used to track changes in code.</dd>
 
-                <dt><strong>GitHub</strong></dt>
+                <dt>GitHub</dt>
                 <dd>A platform for hosting and collaborating on code repositories.</dd>
             </dl>
         </section>
 
-        <section>
+        <section class="card">
             <h2>Learning Resources</h2>
 
-            <ul>
+            <ul class="resource-links">
                 <li>
                     <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
                        target="_blank" rel="noopener noreferrer">
                         HTML Documentation
                     </a>
                 </li>
-
                 <li>
                     <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"
                        target="_blank" rel="noopener noreferrer">
                         CSS Documentation
                     </a>
                 </li>
-
                 <li>
                     <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
                        target="_blank" rel="noopener noreferrer">
@@ -168,10 +166,10 @@
             </ul>
         </section>
 
-        <section>
+        <section class="card">
             <h2>My Learning Goals</h2>
 
-            <details>
+            <details class="goal-item">
                 <summary>Frontend Development</summary>
                 <p>
                     I am practicing HTML, CSS, and JavaScript
@@ -179,7 +177,7 @@
                 </p>
             </details>
 
-            <details>
+            <details class="goal-item">
                 <summary>Future Career Goals</summary>
                 <p>
                     I want to gain practical frontend development
@@ -188,9 +186,10 @@
                 </p>
             </details>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
     </footer>
 

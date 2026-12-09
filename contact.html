@@ -1,184 +1,194 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact Me | Yayneabeba</title>
-</head>
-<body>
-
-    <header>
-        <h1>Contact Me</h1>
-
-        <nav aria-label="Main Navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="skills.html">Skills and Education</a></li>
-                <li><a href="projects.html">Projects and Achievements</a></li>
-                <li><a href="media.html">Media and Interests</a></li>
-                <li><a href="contact.html">Contact Me</a></li>
-            </ul>
-        </nav>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="site-title">Contact Me</h1>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Me</a></li>
+          <li>
+            <a href="skills.html" class="nav-link">Skills and Education</a>
+          </li>
+          <li>
+            <a href="projects.html" class="nav-link"
+              >Projects and Achievements</a
+            >
+          </li>
+          <li><a href="media.html" class="nav-link">Media and Interests</a></li>
+          <li>
+            <a href="contact.html" class="nav-link active" aria-current="page"
+              >Contact Me</a
+            >
+          </li>
+        </ul>
+      </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>Get in Touch</h2>
+    <main class="content">
+      <section class="card">
+        <h2>Get in Touch</h2>
 
-            <p>
-                Thank you for visiting my personal website.
-                If you have questions, project ideas, or work
-                opportunities, feel free to contact me.
-            </p>
+        <p>
+          Thank you for visiting my personal website. If you have questions,
+          project ideas, or work opportunities, feel free to contact me.
+        </p>
 
-            <address>
-                Email:
-                <a href="mailto:yayneabeba98@gmail.com">
-                    yayneabeba98@gmail.com
-                </a>
-            </address>
-        </section>
+        <address class="contact-info">
+          Email:
+          <a href="mailto:yayneabeba98@gmail.com">yayneabeba98@gmail.com</a>
+        </address>
+      </section>
 
-        <section>
-            <h2>Send Me a Message</h2>
+      <section class="card">
+        <h2>Send Me a Message</h2>
 
-            <form action="#" method="get">
+        <form class="contact-form" action="#" method="get">
+          <fieldset class="form-fieldset">
+            <legend>Personal Information</legend>
 
-                <fieldset>
-                    <legend>Personal Information</legend>
+            <div class="form-group">
+              <label for="fullname">Full Name:</label>
+              <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="Enter your full name"
+                required
+                minlength="2"
+                maxlength="60"
+              />
+            </div>
 
-                    <label for="fullname">Full Name:</label><br>
-                    <input
-                        type="text"
-                        id="fullname"
-                        name="fullname"
-                        placeholder="Enter your full name"
-                        required
-                        minlength="2"
-                        maxlength="60"
-                    >
-                    <br><br>
+            <div class="form-group">
+              <label for="email">Email Address:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+                required
+              />
+            </div>
 
-                    <label for="email">Email Address:</label><br>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="example@email.com"
-                        required
-                    >
-                    <br><br>
+            <div class="form-group">
+              <label for="phone">Phone Number:</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number"
+                pattern="[0-9+() -]{7,20}"
+              />
+            </div>
 
-                    <label for="phone">Phone Number:</label><br>
-                    <input
-                        type="tel"
-                        id="phone"
-                        name="phone"
-                        placeholder="Enter your phone number"
-                        pattern="[0-9+() -]{7,20}"
-                    >
-                    <br><br>
+            <div class="form-group">
+              <label for="website">Your Website:</label>
+              <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="https://example.com"
+              />
+            </div>
 
-                    <label for="website">Your Website:</label><br>
-                    <input
-                        type="url"
-                        id="website"
-                        name="website"
-                        placeholder="https://example.com"
-                    >
-                    <br><br>
+            <div class="form-group">
+              <label for="date">Date of Birth:</label>
+              <input type="date" id="date" name="date" />
+            </div>
+          </fieldset>
 
-                    <label for="date">Date of Birth:</label><br>
-                    <input
-                        type="date"
-                        id="date"
-                        name="date"
-                    >
-                </fieldset>
+          <fieldset class="form-fieldset">
+            <legend>Message Information</legend>
 
-                <br>
+            <div class="form-group">
+              <label for="subject">Message Subject:</label>
+              <select id="subject" name="subject" required>
+                <option value="">Choose a subject</option>
+                <option value="project">Project Collaboration</option>
+                <option value="work">Work Opportunity</option>
+                <option value="question">General Question</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
 
-                <fieldset>
-                    <legend>Message Information</legend>
+            <div class="form-group">
+              <p class="form-question">How did you find my website?</p>
 
-                    <label for="subject">Message Subject:</label><br>
-                    <select id="subject" name="subject" required>
-                        <option value="">Choose a subject</option>
-                        <option value="project">Project Collaboration</option>
-                        <option value="work">Work Opportunity</option>
-                        <option value="question">General Question</option>
-                        <option value="other">Other</option>
-                    </select>
-                    <br><br>
+              <div class="radio-group">
+                <div class="choice">
+                  <input
+                    type="radio"
+                    id="github"
+                    name="source"
+                    value="github"
+                  />
+                  <label for="github">GitHub</label>
+                </div>
+                <div class="choice">
+                  <input
+                    type="radio"
+                    id="friend"
+                    name="source"
+                    value="friend"
+                  />
+                  <label for="friend">A Friend</label>
+                </div>
+                <div class="choice">
+                  <input
+                    type="radio"
+                    id="other-source"
+                    name="source"
+                    value="other"
+                  />
+                  <label for="other-source">Other</label>
+                </div>
+              </div>
+            </div>
 
-                    <p>How did you find my website?</p>
+            <div class="form-group">
+              <label for="message">Your Message:</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+                required
+                minlength="10"
+                maxlength="1000"
+              ></textarea>
+            </div>
 
-                    <input
-                        type="radio"
-                        id="github"
-                        name="source"
-                        value="github"
-                    >
-                    <label for="github">GitHub</label>
-                    <br>
+            <div class="choice checkbox-group">
+              <input
+                type="checkbox"
+                id="agreement"
+                name="agreement"
+                value="yes"
+                required
+              />
+              <label for="agreement"
+                >I confirm that the information provided is correct.</label
+              >
+            </div>
+          </fieldset>
 
-                    <input
-                        type="radio"
-                        id="friend"
-                        name="source"
-                        value="friend"
-                    >
-                    <label for="friend">A Friend</label>
-                    <br>
-
-                    <input
-                        type="radio"
-                        id="other-source"
-                        name="source"
-                        value="other"
-                    >
-                    <label for="other-source">Other</label>
-                    <br><br>
-
-                    <label for="message">Your Message:</label><br>
-                    <textarea
-                        id="message"
-                        name="message"
-                        rows="6"
-                        cols="40"
-                        placeholder="Write your message here..."
-                        required
-                        minlength="10"
-                        maxlength="1000"
-                    ></textarea>
-                    <br><br>
-
-                    <input
-                        type="checkbox"
-                        id="agreement"
-                        name="agreement"
-                        value="yes"
-                        required
-                    >
-                    <label for="agreement">
-                        I confirm that the information provided is correct.
-                    </label>
-                </fieldset>
-
-                <br>
-
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear Form</button>
-
-            </form>
-        </section>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <button class="btn btn-secondary" type="reset">Clear Form</button>
+          </div>
+        </form>
+      </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
+    <footer class="site-footer">
+      <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
     </footer>
-
-</body>
+  </body>
 </html>

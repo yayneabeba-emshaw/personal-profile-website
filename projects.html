@@ -1,32 +1,30 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Projects and Achievements</title>
+    <title>Projects and Achievements | Yayneabeba</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>My Projects and Achievements</h1>
-
-        <nav aria-label="Main Navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="skills.html">Skills and Education</a></li>
-                <li><a href="projects.html">Projects and Achievements</a></li>
-                <li><a href="media.html">Media and Interests</a></li>
-                <li><a href="contact.html">Contact Me</a></li>
+    <header class="site-header">
+        <h1 class="site-title">My Projects and Achievements</h1>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+                <li><a href="skills.html" class="nav-link">Skills and Education</a></li>
+                <li><a href="projects.html" class="nav-link active" aria-current="page">Projects and Achievements</a></li>
+                <li><a href="media.html" class="nav-link">Media and Interests</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Me</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main class="content">
 
-        <section>
+        <section class="card">
             <h2>My Portfolio</h2>
             <p>
                 Welcome to my project portfolio! Here you can explore
@@ -35,19 +33,18 @@
             </p>
         </section>
 
-        <section>
+        <section class="card project-card">
             <h2>Project 1: Personal Budget Tool</h2>
 
             <article>
-                <figure>
+                <figure class="project-figure">
                     <img
+                        class="project-img"
                         src="images/project1.png"
                         alt="Screenshot of my Personal Budget Tool project"
                         width="400"
                     >
-                    <figcaption>
-                        Personal Budget Tool project preview.
-                    </figcaption>
+                    <figcaption>Personal Budget Tool project preview.</figcaption>
                 </figure>
 
                 <p>
@@ -57,7 +54,7 @@
                 </p>
 
                 <h3>Technologies Used</h3>
-                <ul>
+                <ul class="feature-list">
                     <li>HTML for page structure</li>
                     <li>CSS for styling</li>
                     <li>JavaScript for functionality</li>
@@ -65,6 +62,7 @@
 
                 <p>
                     <a
+                        class="btn btn-primary"
                         href="https://github.com/yayneabeba-emshaw/GDG-Mini-Project"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -75,21 +73,20 @@
             </article>
         </section>
 
-        <hr>
+        <hr class="divider">
 
-        <section>
+        <section class="card project-card">
             <h2>Project 2: Portfolio Website</h2>
 
             <article>
-                <figure>
+                <figure class="project-figure">
                     <img
+                        class="project-img"
                         src="images/project2.png"
                         alt="Screenshot of my personal portfolio website"
                         width="400"
                     >
-                    <figcaption>
-                        Personal portfolio website preview.
-                    </figcaption>
+                    <figcaption>Personal portfolio website preview.</figcaption>
                 </figure>
 
                 <p>
@@ -99,7 +96,7 @@
                 </p>
 
                 <h3>Main Features</h3>
-                <ol>
+                <ol class="feature-list">
                     <li>Personal introduction</li>
                     <li>Skills and experience
                         <ul>
@@ -113,6 +110,7 @@
 
                 <p>
                     <a
+                        class="btn btn-primary"
                         href="https://github.com/yayneabeba-emshaw/html_project"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -123,21 +121,20 @@
             </article>
         </section>
 
-        <hr>
+        <hr class="divider">
 
-        <section>
+        <section class="card project-card">
             <h2>Project 3: Aroma Café Landing Page</h2>
 
             <article>
-                <figure>
+                <figure class="project-figure">
                     <img
+                        class="project-img"
                         src="images/project3.png"
                         alt="Screenshot of the Aroma Café landing page"
                         width="400"
                     >
-                    <figcaption>
-                        Aroma Café landing page preview.
-                    </figcaption>
+                    <figcaption>Aroma Café landing page preview.</figcaption>
                 </figure>
 
                 <p>
@@ -148,7 +145,7 @@
                 </p>
 
                 <h3>Website Sections</h3>
-                <ul>
+                <ul class="feature-list">
                     <li>Home</li>
                     <li>About the café</li>
                     <li>Menu</li>
@@ -157,6 +154,7 @@
 
                 <p>
                     <a
+                        class="btn btn-primary"
                         href="https://yayneabeba-emshaw.github.io/coffee-shop-landing/"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -167,12 +165,12 @@
             </article>
         </section>
 
-        <hr>
+        <hr class="divider">
 
-        <section>
+        <section class="card">
             <h2>My Achievements</h2>
 
-            <ul>
+            <ul class="achievements-list">
                 <li>Built practical web development projects.</li>
                 <li>Practiced HTML, CSS, and JavaScript.</li>
                 <li>Published a website using GitHub Pages.</li>
@@ -180,7 +178,7 @@
             </ul>
         </section>
 
-        <section>
+        <section class="card cv-section">
             <h2>My CV</h2>
 
             <p>
@@ -188,14 +186,12 @@
                 education, technical skills, and experience.
             </p>
 
-            <a href="files/CV_Yayneabeba.pdf" download>
-                Download My CV (PDF)
-            </a>
+            <a class="btn btn-primary" href="files/CV_Yayneabeba.pdf" download>Download My CV (PDF)</a>
         </section>
 
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
     </footer>
 

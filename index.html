@@ -1,88 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yayneabeba | Home</title>
-  </head>
-  <body>
-    <header>
-      <h1>Welcome to My Personal Website</h1>
-      <p>Software Engineering Student and Content Creator</p>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-      <nav aria-label="Main Navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
-          <li><a href="skills.html">Skills and Education</a></li>
-          <li><a href="projects.html">Projects and Achievements</a></li>
-          <li><a href="media.html">Media and Interests</a></li>
-          <li><a href="contact.html">Contact Me</a></li>
-        </ul>
-      </nav>
+    <header class="site-header">
+        <h1 class="site-title">Welcome to My Personal Website</h1>
+        <p class="site-tagline">Software Engineering Student and Content Creator</p>
+
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+                <li><a href="skills.html" class="nav-link">Skills and Education</a></li>
+                <li><a href="projects.html" class="nav-link">Projects and Achievements</a></li>
+                <li><a href="media.html" class="nav-link">Media and Interests</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Me</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <main>
-      <section>
-        <h2>Hello, I'm Yayneabeba!</h2>
+    <main class="content">
 
-        <img
-          src="images/profile.png"
-          alt="Profile photo of Yayneabeba"
-          width="200"
-        />
+        <section class="card profile-section">
+            <h2>Hello, I'm Yayneabeba!</h2>
 
-        <p>
-          I am a Software Engineering student at Addis Ababa Science and
-          Technology University. I am passionate about web development,
-          creativity, and content creation.
-        </p>
+            <img
+                class="profile-img"
+                src="images/profile.png"
+                alt="Profile photo of Yayneabeba"
+                width="200"
+            >
 
-        <p>
-          I enjoy building websites that combine technology, creativity, and
-          practical solutions to real-world problems.
-        </p>
+            <p>
+                I am a Software Engineering student at Addis Ababa Science and
+                Technology University. I am passionate about web development,
+                creativity, and content creation. I enjoy building websites that
+                combine technology, creativity, and practical solutions to real-world
+                problems.
+            </p>
 
-        <a href="files/CV_Yayneabeba.pdf" download> Download My CV </a>
-      </section>
+            <a class="btn btn-primary" href="files/CV_Yayneabeba.pdf" download>Download My CV</a>
+        </section>
 
-      <section>
-        <h2>Welcome to My Portfolio</h2>
+        <section class="card portfolio-intro">
+            <h2>Welcome to My Portfolio</h2>
 
-        <p>
-          This website introduces my background, education, technical skills,
-          projects, and interests.
-        </p>
+            <p>
+                This website introduces my background, education, technical skills,
+                projects, and interests.
+            </p>
 
-        <p>Explore the following pages to learn more about me:</p>
+            <p>Explore the following pages to learn more about me:</p>
 
-        <ul>
-          <li><a href="about.html">Learn about me</a></li>
-          <li><a href="skills.html">Explore my skills</a></li>
-          <li><a href="projects.html">View my projects</a></li>
-          <li><a href="media.html">Discover my interests</a></li>
-          <li><a href="contact.html">Get in touch with me</a></li>
-        </ul>
-      </section>
+            <ul class="page-links">
+                <li><a href="about.html">Learn about me</a></li>
+                <li><a href="skills.html">Explore my skills</a></li>
+                <li><a href="projects.html">View my projects</a></li>
+                <li><a href="media.html">Discover my interests</a></li>
+                <li><a href="contact.html">Get in touch with me</a></li>
+            </ul>
+        </section>
 
-      <section>
-        <h2>My Career Goal</h2>
+        <section class="card goal-section">
+            <h2>My Career Goal</h2>
 
-        <p>
-          My current goal is to improve my frontend development skills, build
-          useful web applications, and gain practical experience through
-          projects and internships.
-        </p>
+            <p>
+                My current goal is to improve my frontend development skills, build
+                useful web applications, and gain practical experience through
+                projects and internships.
+            </p>
 
-        <p>
-          In the future, I also hope to explore artificial intelligence and
-          build intelligent software systems.
-        </p>
-      </section>
+            <p>
+                In the future, I also hope to explore artificial intelligence and
+                build intelligent software systems.
+            </p>
+        </section>
+
     </main>
 
-    <footer>
-      <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
+    <footer class="site-footer">
+        <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
     </footer>
-  </body>
+
+</body>
 </html>

@@ -1,135 +1,108 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Media and Interests | Yayneabeba</title>
-  </head>
-  <body>
-    <header>
-      <h1>My Media and Interests</h1>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media and Interests | Yayneabeba</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-      <nav aria-label="Main Navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
-          <li><a href="skills.html">Skills and Education</a></li>
-          <li><a href="projects.html">Projects and Achievements</a></li>
-          <li><a href="media.html">Media and Interests</a></li>
-          <li><a href="contact.html">Contact Me</a></li>
-        </ul>
-      </nav>
+    <header class="site-header">
+        <h1 class="site-title">My Media and Interests</h1>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+                <li><a href="skills.html" class="nav-link">Skills and Education</a></li>
+                <li><a href="projects.html" class="nav-link">Projects and Achievements</a></li>
+                <li><a href="media.html" class="nav-link active" aria-current="page">Media and Interests</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Me</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <main>
-      <section>
-        <h2>My Creative Interests</h2>
+    <main class="content">
 
-        <p>
-          Apart from software engineering, I enjoy writing scripts and poems,
-          creating content, listening to music, and exploring new ideas.
-        </p>
-      </section>
+        <section class="card">
+            <h2>My Creative Interests</h2>
 
-      <section>
-        <h2>My Favorite Music</h2>
+            <p>
+                Apart from software engineering, I enjoy writing scripts and poems,
+                creating content, listening to music, and exploring new ideas.
+            </p>
+        </section>
 
-        <p>Music is one of the ways I relax and enjoy my free time.</p>
+        <section class="card">
+            <h2>My Favorite Music</h2>
 
-        <audio controls>
-          <source src="media/music.mp3" type="audio/mpeg" />
-          Your browser does not support the audio element.
-        </audio>
-      </section>
+            <p>Music is one of the ways I relax and enjoy my free time.</p>
 
-      <section>
-        <h2>My Video</h2>
+            <audio class="media-audio" controls>
+                <source src="media/music.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
 
-        <p>
-          This section allows me to share a video related to my interests or
-          learning journey.
-        </p>
+        <section class="card">
+            <h2>My Video</h2>
 
-        <video width="400" controls>
-          <source src="media/music-video.mp4" type="video/mp4" />
-          Your browser does not support the video element.
-        </video>
-      </section>
+            <p>
+                This section allows me to share a video related to my interests or
+                learning journey.
+            </p>
 
-      <section>
-        <h2>Embedded YouTube Video</h2>
+            <video class="media-video" width="400" controls>
+                <source src="media/music-video.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
 
-        <p>Watch an embedded video directly on this page.</p>
+        <section class="card">
+            <h2>Embedded YouTube Video</h2>
 
-        <iframe
-          width="400"
-          height="225"
-          src="https://www.youtube-nocookie.com/embed/ysz5S6PUM-U"
-          title="Embedded YouTube video"
-          allow="
-            accelerometer;
-            autoplay;
-            clipboard-write;
-            encrypted-media;
-            gyroscope;
-            picture-in-picture;
-            web-share;
-          "
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-        >
-        </iframe>
-      </section>
+            <p>Watch an embedded video directly on this page.</p>
 
-      <section>
-        <h2>My Favorite Activities</h2>
+            <div class="video-wrapper">
+                <iframe
+                    width="400"
+                    height="225"
+                    src="https://www.youtube-nocookie.com/embed/ysz5S6PUM-U"
+                    title="Embedded YouTube video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                ></iframe>
+            </div>
+        </section>
 
-        <ul>
-          <li>Practicing web development</li>
-          <li>Writing scripts and poems</li>
-          <li>Creating digital content</li>
-          <li>Listening to music</li>
-          <li>Learning new technologies</li>
-        </ul>
-      </section>
+        <section class="card">
+            <h2>My Favorite Activities</h2>
 
-      <section>
-        <h2>Useful External Resources</h2>
+            <ul class="activity-list">
+                <li>Practicing web development</li>
+                <li>Writing scripts and poems</li>
+                <li>Creating digital content</li>
+                <li>Listening to music</li>
+                <li>Learning new technologies</li>
+            </ul>
+        </section>
 
-        <p>
-          <a
-            href="https://developer.mozilla.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            MDN Web Docs
-          </a>
-        </p>
+        <section class="card">
+            <h2>Useful External Resources</h2>
 
-        <p>
-          <a
-            href="https://www.freecodecamp.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            freeCodeCamp
-          </a>
-        </p>
+            <ul class="resource-links">
+                <li><a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+                <li><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+        </section>
 
-        <p>
-          <a
-            href="https://github.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
-        </p>
-      </section>
     </main>
 
-    <footer>
-      <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
+    <footer class="site-footer">
+        <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
     </footer>
-  </body>
+
+</body>
 </html>

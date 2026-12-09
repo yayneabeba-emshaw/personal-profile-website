@@ -1,33 +1,34 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Yayneabeba</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>About Me</h1>
-
-        <nav aria-label="Main Navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="skills.html">Skills and Education</a></li>
-                <li><a href="projects.html">Projects and Achievements</a></li>
-                <li><a href="media.html">Media and Interests</a></li>
-                <li><a href="contact.html">Contact Me</a></li>
+    <header class="site-header">
+        <h1 class="site-title">About Me</h1>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active" aria-current="page">About Me</a></li>
+                <li><a href="skills.html" class="nav-link">Skills and Education</a></li>
+                <li><a href="projects.html" class="nav-link">Projects and Achievements</a></li>
+                <li><a href="media.html" class="nav-link">Media and Interests</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Me</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section>
+    <main class="content">
+
+        <section class="card bio-section">
             <h2>My Biography</h2>
 
             <img
+                class="profile-img"
                 src="images/profilee.jpg"
                 alt="Yayneabeba's profile photograph"
                 width="180"
@@ -47,10 +48,10 @@
             </p>
         </section>
 
-        <section>
+        <section class="card">
             <h2>My Educational Background</h2>
 
-            <ul>
+            <ul class="info-list">
                 <li>
                     <strong>University:</strong>
                     Addis Ababa Science and Technology University
@@ -66,10 +67,10 @@
             </ul>
         </section>
 
-        <section>
+        <section class="card">
             <h2>My Interests</h2>
 
-            <ol>
+            <ol class="interest-list">
                 <li>Frontend web development</li>
                 <li>Programming and problem-solving</li>
                 <li>Script and poem writing</li>
@@ -78,10 +79,10 @@
             </ol>
         </section>
 
-        <section>
+        <section class="card">
             <h2>My Favorite Quote</h2>
 
-            <blockquote>
+            <blockquote class="quote">
                 "The secret of getting ahead is getting started."
             </blockquote>
 
@@ -91,7 +92,7 @@
             </p>
         </section>
 
-        <section>
+        <section class="card abbr-section">
             <h2>Abbreviations in Web Development</h2>
 
             <p>
@@ -110,7 +111,7 @@
             </p>
         </section>
 
-        <section>
+        <section class="card">
             <h2>My Personal Philosophy</h2>
 
             <p>
@@ -118,9 +119,10 @@
                 and use technology to solve meaningful problems.
             </p>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Yayneabeba. All Rights Reserved.</p>
     </footer>
 
